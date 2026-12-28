@@ -29,7 +29,7 @@ identifiers:
     description: 'Zenodo current version 1.2.0 (2026-11-17): The Riccati Vorticity Estimate M′ ≤ C − kM² Fails for 3D Navier–Stokes on T³: An Explicit Counterexample and a Lean-Checked Audit of the Symplectic-Tether Draft'
 date-released: "2026-11-10"
 license: Apache-2.0
-repository-code: "https://github.com/BenFrohman/ns-tether-key-estimate-refutation"
+repository-code: "https://github.com/BenFrohman/ns-riccati-estimate-counterexample"
 keywords:
   - Navier-Stokes equations
   - vorticity

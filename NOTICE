@@ -1,4 +1,4 @@
-ns-tether-key-estimate-refutation
+ns-riccati-estimate-counterexample
 Copyright 2026 Benjamin Stanley Frohman
 
 Code (lean/, scripts/, verify.sh and other software files) is licensed under the

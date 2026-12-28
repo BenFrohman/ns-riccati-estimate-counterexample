@@ -4,7 +4,7 @@ Author: Benjamin Stanley Frohman
 
 These files are the Lean axiom output, the Lean build log, and the Arb
 certificate result from the 10 November 2026 verification of
-`ns-tether-key-estimate-refutation`. They do not change any mathematical
+`ns-riccati-estimate-counterexample`. They do not change any mathematical
 claim of the paper.
 
 ## Byte-identical `out/` logs
@@ -15,9 +15,9 @@ The six files in `out/` are byte-identical across:
   `/tmp/nsrel101-fresh-hebl`, `/tmp/nsrel102-fresh-JqFq`);
 - `paper/axioms.txt` in the repository (same bytes as `out/axioms.log`);
 - the GitHub Actions `verify-logs` artifacts of runs
-  [42916652258](https://github.com/BenFrohman/ns-tether-key-estimate-refutation/actions/runs/42916652258)
+  [42916652258](https://github.com/BenFrohman/ns-riccati-estimate-counterexample/actions/runs/42916652258)
   (pull request #1) and
-  [42916649801](https://github.com/BenFrohman/ns-tether-key-estimate-refutation/actions/runs/42916649801)
+  [42916649801](https://github.com/BenFrohman/ns-riccati-estimate-counterexample/actions/runs/42916649801)
   (push of `ci/rebuild-verify`).
 
 SHA-256:

@@ -74,8 +74,8 @@ Numerical simulations (`scripts/ns_check.py`) are **supporting only** and are no
 Requirements: [elan](https://github.com/leanprover/elan), git, curl, and python3 (3.10 or later) with venv.
 
 ```bash
-git clone https://github.com/BenFrohman/ns-tether-key-estimate-refutation
-cd ns-tether-key-estimate-refutation
+git clone https://github.com/BenFrohman/ns-riccati-estimate-counterexample
+cd ns-riccati-estimate-counterexample
 ./verify.sh              # add --numerics to also run the (supporting-only) simulation
 ```
 
